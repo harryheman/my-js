@@ -1,5 +1,10 @@
 export const newThings = [
   {
+    title: 'Объяснение WebMCP на примере приложения списка задач',
+    href: 'https://habr.com/ru/articles/1116864/',
+    target: '_blank',
+  },
+  {
     title: 'Будущее CSS',
     href: 'https://habr.com/ru/companies/timeweb/articles/1104240/',
     target: '_blank',
