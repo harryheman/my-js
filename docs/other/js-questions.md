@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1.2
+sidebar_position: 1.3
 title: Вопросы по JavaScript. Версия 1
 description: Вопросы по JavaScript для подготовки к собеседованию
 keywords: ['javascript', 'js', 'interview', 'questions', 'собеседование', 'интервью', 'вопросы']

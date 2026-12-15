@@ -1,5 +1,10 @@
 export const newThings = [
   {
+    title: 'Цены в России: февраль 2022 - декабрь 2026',
+    href: 'docs/other/prices-2022-2026',
+    target: '',
+  },
+  {
     title: 'Объяснение WebMCP на примере приложения списка задач',
     href: 'https://habr.com/ru/articles/1116864/',
     target: '_blank',

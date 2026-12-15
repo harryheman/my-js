@@ -66,7 +66,7 @@ export default function Home() {
           </div>
 
           <p className='hero__subtitle small'>
-            Дата последнего обновления: 26.09.2026.
+            Дата последнего обновления: 15.12.2026.
           </p>
 
           <p className='hero__subtitle small'>
