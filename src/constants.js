@@ -1,5 +1,10 @@
 export const newThings = [
   {
+    title: 'Налоги и взносы в России: полный расчет на 2026 год',
+    href: 'docs/other/taxes-2026',
+    target: '',
+  },
+  {
     title: 'Цены в России: февраль 2022 - декабрь 2026',
     href: 'docs/other/prices-2022-2026',
     target: '',
