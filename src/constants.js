@@ -1,5 +1,15 @@
 export const newThings = [
   {
+    title: 'Daymark - Personal calendar',
+    href: 'https://daymark-app-web.netlify.app/',
+    target: '_blank',
+  },
+  {
+    title: 'Pacman - Neon Arcade',
+    href: 'https://pacman-game-web.netlify.app/',
+    target: '_blank',
+  },
+  {
     title: 'Налоги и взносы в России: полный расчет на 2026 год',
     href: 'docs/other/taxes-2026',
     target: '',
