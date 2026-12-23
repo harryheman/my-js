@@ -1,9 +1,7 @@
 ---
 sidebar_position: 10
 title: Сниппеты CSS и SASS
-description: Примеры кода на CSS и SASS
-keywords: ['css', 'sass', 'scss', 'snippets', 'examples', 'сниппеты', 'примеры']
-tags: ['css', 'sass', 'scss', 'snippets', 'examples', 'сниппеты', 'примеры']
+description: Полезные фрагменты кода на CSS и SASS
 ---
 
 # Сниппеты CSS & SASS

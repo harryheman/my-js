@@ -1,8 +1,6 @@
 ---
 title: Сниппеты Node.js
-description: Примеры кода на Node.js
-keywords: ['javascript', 'js', 'node.js', 'nodejs', 'node', 'snippets', 'examples', 'сниппеты', 'примеры']
-tags: ['javascript', 'js', 'node.js', 'nodejs', 'node', 'snippets', 'examples', 'сниппеты', 'примеры']
+description: Полезные фрагменты кода на Node.js
 ---
 
 # Сниппеты Node.js

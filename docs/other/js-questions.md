@@ -1,12 +1,10 @@
 ---
 sidebar_position: 1.4
-title: Вопросы по JavaScript. Версия 1
+title: Вопросы по JavaScript
 description: Вопросы по JavaScript для подготовки к собеседованию
-keywords: ['javascript', 'js', 'interview', 'questions', 'собеседование', 'интервью', 'вопросы']
-tags: ['javascript', 'js', 'interview', 'questions', 'собеседование', 'интервью', 'вопросы']
 ---
 
-# Вопросы по JavaScript. Версия 1
+# Вопросы по JavaScript
 
 Каким будет вывод?
 

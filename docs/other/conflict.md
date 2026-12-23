@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1.1
+sidebar_position: 1.2
 title: Кому выгоден Конфликт
 description: Кому выгоден Конфликт
 ---

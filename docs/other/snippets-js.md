@@ -1,9 +1,7 @@
 ---
 sidebar_position: 7
 title: Сниппеты JavaScript. Часть 1
-description: Примеры кода на JavaScript
-keywords: ['javascript', 'js', 'snippets', 'examples', 'сниппеты', 'примеры']
-tags: ['javascript', 'js', 'snippets', 'examples', 'сниппеты', 'примеры']
+description: Полезные фрагменты кода на JavaScript
 ---
 
 # Сниппеты JavaScript. Часть 1

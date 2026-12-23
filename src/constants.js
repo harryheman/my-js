@@ -1,5 +1,15 @@
 export const newThings = [
   {
+    title: 'Ваш JavaScript Error вас обманывает',
+    href: 'docs/other/js-error',
+    target: '',
+  },
+  {
+    title: 'Красота миксинов CSS',
+    href: 'https://habr.com/ru/articles/1123356/',
+    target: '_blank',
+  },
+  {
     title: 'Daymark - Personal calendar',
     href: 'https://daymark-app-web.netlify.app/',
     target: '_blank',
