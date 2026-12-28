@@ -1,5 +1,10 @@
 export const newThings = [
   {
+    title: 'Зодиак - гороскоп на сегодня, завтра, неделю, месяц и год',
+    href: 'https://zodiac-app-three.vercel.app/',
+    target: '_blank',
+  },
+  {
     title: 'Ваш JavaScript Error вас обманывает',
     href: 'docs/other/js-error',
     target: '',
@@ -15,7 +20,7 @@ export const newThings = [
     target: '_blank',
   },
   {
-    title: 'Pacman - Neon Arcade',
+    title: 'Pacman - Neon arcade',
     href: 'https://pacman-game-web.netlify.app/',
     target: '_blank',
   },
